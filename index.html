@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Blog preview card</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Outfit&display=swap"
+  rel="stylesheet">
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+      *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  .profile_info_text{
+    font-family: "Figtree", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 900;
+    font-size: 10px;
+    
+    color: black  
+  }
+
+  .heading {
+  font-family: "Figtree", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 800;
+  font-style: bold;
+}
+.card-large-heading{
+margin-top: 5px;
+   font-family: "Figtree", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 800;
+  font-size: 10px;
+  font-style: bold;
+}
+
+  .container{
+
+ 
+    width: 95vw;
+    height: 75vh;
+    background-color:  hsl(47, 88%, 63%);
+    border-radius: 20px;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 0 10px 30px 0 rgba(0, 0, 0, 0.15);
+    margin: auto;
+    margin-top: 5% ;
+
+  
+  }
+  .card{
+    width: 350px;
+    height: 420px;
+    background-color: white;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 8px 8px 0px 0px #000;
+    border: 1px solid #000;
+  }
+  .card-image{
+   
+    
+    border-radius: 20px;
+ 
+  }
+ .card-image-img{
+    width: 100%;
+    height: 100%;
+    
+    border-radius: 10px;
+  }
+  .card-tag{
+    margin-top: 10px;
+  }
+  .card-tag-text{
+    
+    background-color:hsl(47, 88%, 63%); 
+    padding: 8px;
+    border-radius: 5px;
+    color: black;
+    font-size: 10px;
+    text-align: center;
+    
+   
+    
+   
+
+  }
+
+  .card-tag-published{
+    
+    font-family: "Figtree", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: bold;
+    
+    margin-top: 16px;
+    color: black;
+    font-size: 10px;
+    
+    
+   
+    
+   
+
+  }
+  .card-content p{
+      font-family: "Figtree", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  
+    
+    margin-top: 5px;
+    color: hsl(0, 0%, 42%);
+    font-size: 16px;
+  
+  }
+  .circular-image{
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+  }
+.profile_info{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+ <div class="card-image">
+  <img class="card-image-img"  src="./assets/images/illustration-article.svg" alt="">
+ </div>
+ <div class="card-tag">
+
+  <span class="card-tag-text heading">Learning</span>
+  <p class="card-tag-published">Published 21 Dec 2023</p>
+
+ </div>
+<div class="card-large-heading">
+  <h1 class="large-heading">HTML & CSS foundations</h1>
+</div>
+ <div class="card-content">
+  <p>These languages are the backbone of every website, defining structure, content, and presentation.</p>
+<div class="profile_info">
+  <img class="circular-image" src="./assets/images/image-avatar.webp" alt=""> </img>
+  <span class="profile_info_text">Greg Hooper</p>
+</div>
+ </div>
+    </div>
+  </div>
+
+
+
+
+  
+  
+
+</body>
+</html>
